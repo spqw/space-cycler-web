@@ -2,6 +2,7 @@ import { useState, useMemo } from "react";
 import { StepCard } from "./components/StepCard";
 import { CodeBlock } from "./components/CodeBlock";
 import { ConfigEditor } from "./components/ConfigEditor";
+import "./App.css";
 import { DEFAULT_CONFIG, configToYaml } from "./lib/config";
 import { generateSkhdEntries, renderSkhdrc } from "./lib/skhd";
 import {
